@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Maedeh Daryanavard
 
-### AI Engineer | Computer Vision | Deep Learning
+### AI/ML Engineer | Applied AI Researcher | Computer Vision
 
-Building intelligent systems through AI research, computer vision, and Python.
+Developing intelligent, reliable, and computationally efficient AI solutions through machine learning, deep learning, and software engineering.
 
 <p>
   <a href="https://Maedeh-Daryanavard.github.io">
@@ -23,24 +24,24 @@ Building intelligent systems through AI research, computer vision, and Python.
 
 ## 👨‍💻 About Me
 
-- 🎓 AI researcher with a PhD background in artificial intelligence.
-- 🧠 Interested in deep learning, computer vision, and intelligent systems.
-- 🖼️ Research focus: Scene-aware image aesthetic quality assessment.
-- 🐍 Experienced in Python and machine learning workflows.
-- 🚀 Interested in turning AI research into practical applications.
+- 🎓 Computer Science PhD researcher at the University of Groningen (research completed, defence pending).
+- 🧠 Specialising in Machine Learning, Deep Learning, and Computer Vision.
+- 🖼️ Research focus: Scene-aware image aesthetic quality assessment and human visual perception.
+- ⚡ Interested in computationally efficient AI architectures and model optimisation.
+- 🔬 Experienced in statistical analysis, predictive modelling, and end-to-end ML development.
+- 🚀 Building practical AI applications, multimodal systems, semantic search, and RAG solutions.
 
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,git,github,vscode" alt="Technical skills"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,docker,git,github,vscode" alt="Technical skills"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-8A2BE2?style=flat-square"/>
   <img src="https://img.shields.io/badge/Computer%20Vision-Image%20Analysis-007ACC?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-AI-FF6F00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Predictive%20Modelling-FF6F00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Multimodal%20AI-CLIP%20%7C%20DINOv2-6C63FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data%20Science-Statistical%20Analysis-2E8B57?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AI%20Engineering-API%20%7C%20RAG-DC7633?style=flat-square"/>
 </p>
-
-
-
-How the result will look
